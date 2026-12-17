@@ -27,7 +27,7 @@ Where I spend my time, top to bottom:
 
 ---
 
-### What I've built
+### My Experience and What I built
 
 **Crusoe** · *Software Engineer Intern, Cloud Infrastructure Network Platform*
 - Built a spec-driven network automation pipeline in Python that diffs declared intent against NetBox and applies only the computed delta, replacing manual config entry (**8 VLANs, 1,080 interface memberships** provisioned automatically).
