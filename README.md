@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Bardan Dhakal
@@ -16,7 +15,7 @@ Software engineer · infrastructure, low-level systems &amp; performance
 
 ### whoami
 
-CS senior at UT Arlington (graduating Dec 2026). Across four internships and a stack of side projects, I've gravitated to infrastructure and low-level systems — network automation, deployment orchestration, concurrency, and performance work. Most interested in the problems where reliability and correctness genuinely matter.
+CS senior at UT Arlington (graduating Dec 2026). Across four internships and a stack of side projects, I've gravitated to infrastructure and low-level systems: network automation, deployment orchestration, concurrency, and performance work. Most interested in the problems where reliability and correctness genuinely matter.
 
 Where I spend my time, top to bottom:
 
@@ -30,11 +29,11 @@ Where I spend my time, top to bottom:
 
 ### What I've built
 
-**Crusoe** — *Software Engineer Intern, Cloud Infrastructure Network Platform*
-- Built a spec-driven network automation pipeline in Python that diffs declared intent against NetBox and applies only the computed delta — replacing manual config entry (**8 VLANs, 1,080 interface memberships** provisioned automatically).
-- Automated NVIDIA Cumulus Linux switch OS upgrades as a **Temporal** workflow of idempotent, retryable steps — turning a destructive manual SSH process into a **15–20 min** run that's resumable after mid-run failure and parallel across devices.
+**Crusoe** · *Software Engineer Intern, Cloud Infrastructure Network Platform*
+- Built a spec-driven network automation pipeline in Python that diffs declared intent against NetBox and applies only the computed delta, replacing manual config entry (**8 VLANs, 1,080 interface memberships** provisioned automatically).
+- Automated NVIDIA Cumulus Linux switch OS upgrades as a **Temporal** workflow of idempotent, retryable steps, turning a destructive manual SSH process into a **15–20 min** run that's resumable after mid-run failure and parallel across devices.
 
-**Boston University (SAIL)** — *Software Engineer Intern ×2*
+**Boston University (SAIL)** · *Software Engineer Intern ×2*
 - Automated LLM evaluation pipeline (Langfuse SDK), **500+** inputs, **−80%** manual testing time.
 - NestJS/TypeScript + Apollo GraphQL + MongoDB API, 15+ resolvers, **−60%** over-fetching; Docker on OpenShift with zero-downtime releases.
 
@@ -46,7 +45,7 @@ Where I spend my time, top to bottom:
 |---|---|---|
 | **[Lock-Free Memory Allocator](https://github.com/bardan-dhakal/Lock-Free-Memory-Allocator)** | Concurrent allocator hitting **10× throughput** over `std::allocator` via lock-free / atomic (CAS) design, cache-aware layout | `C++20` `atomics` `Valgrind` |
 | **[HTTP/1.1 Server](https://github.com/bardan-dhakal/cpp-HTTP-1.1-Server)** | Multi-threaded server, **100+ concurrent connections** at sub-ms tail latency, epoll event loop + zero-copy I/O | `C++17` `epoll` `TCP/IP` |
-| **[AutoBoard — HackUTD 2025 🏆](https://github.com/bardan-dhakal/HackUTD_2025)** | Serverless vendor-onboarding system, **−85%** onboarding time, built end-to-end in 24h | `Python` `AWS Lambda` `NLP` |
+| **[AutoBoard · HackUTD 2025 🏆](https://github.com/bardan-dhakal/HackUTD_2025)** | Serverless vendor-onboarding system, **−85%** onboarding time, built end-to-end in 24h | `Python` `AWS Lambda` `NLP` |
 
 ---
 
